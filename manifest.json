@@ -1,0 +1,22 @@
+{
+  "name": "Ro-Beats Gem Planner",
+  "short_name": "RB Planner",
+  "description": "All 5 primaries gem loadout planner",
+  "start_url": "/robeats-gems/",
+  "scope": "/robeats-gems/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#03040a",
+  "theme_color": "#d07ef5",
+  "icons": [
+    { "src": "/robeats-gems/icon-72.svg",           "sizes": "72x72",   "type": "image/svg+xml" },
+    { "src": "/robeats-gems/icon-96.svg",           "sizes": "96x96",   "type": "image/svg+xml" },
+    { "src": "/robeats-gems/icon-128.svg",          "sizes": "128x128", "type": "image/svg+xml" },
+    { "src": "/robeats-gems/icon-144.svg",          "sizes": "144x144", "type": "image/svg+xml" },
+    { "src": "/robeats-gems/icon-152.svg",          "sizes": "152x152", "type": "image/svg+xml" },
+    { "src": "/robeats-gems/icon-192.svg",          "sizes": "192x192", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/robeats-gems/icon-384.svg",          "sizes": "384x384", "type": "image/svg+xml" },
+    { "src": "/robeats-gems/icon-512.svg",          "sizes": "512x512", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/robeats-gems/icon-maskable-512.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
